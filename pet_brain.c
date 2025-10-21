@@ -1,4 +1,4 @@
-PIC CODE:
+//PIC CODE:
 /*
  * File:   Radar controlled Pet Simulator
  * Author: Edidiong Ekong
